@@ -33,7 +33,7 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
         public final String rarity;
         public final String category;
         public final String notes;
-        public final boolean dropped;
+        public boolean dropped;
 
         public DropEntry(String name, String source, String chance, String rarity, String category,
                          String notes, boolean dropped) {
