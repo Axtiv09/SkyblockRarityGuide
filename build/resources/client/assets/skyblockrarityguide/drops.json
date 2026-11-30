@@ -393,7 +393,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Master Skull Tier 2",
@@ -402,7 +402,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Master Skull Tier 3",
@@ -411,7 +411,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Master Skull Tier 4",
@@ -420,7 +420,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Master Skull Tier 5",
@@ -438,7 +438,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Fuming Potato Book",
@@ -447,7 +447,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Treasure Talisman",
@@ -456,7 +456,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Diamond Atom",
@@ -474,7 +474,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Ice Spray Wand",
@@ -528,7 +528,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Adaptive Belt",
@@ -537,7 +537,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Red Scarf",
@@ -546,7 +546,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Scarf's Studies",
@@ -555,7 +555,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "First Master Star",
@@ -618,7 +618,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Second Master Star",
@@ -708,7 +708,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Last Breath",
@@ -717,7 +717,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Shadow Assassin Chestplate",
@@ -726,7 +726,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Livid Dagger",
@@ -735,7 +735,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Third Master Star",
@@ -744,7 +744,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Shadow Assassin Cloak",
@@ -753,7 +753,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Shadow Assassin Leggings",
@@ -762,7 +762,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Warped Stone",
@@ -771,7 +771,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Shadow Assassin Helmet",
@@ -780,7 +780,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Shadow Assassin Boots",
@@ -789,7 +789,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legion 1",
@@ -798,7 +798,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Overload 1",
@@ -807,7 +807,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Dark Orb",
@@ -816,7 +816,7 @@
     "rarity": "Dungeons",
     "category": "Dungeons",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Precursor Eye",
@@ -1500,7 +1500,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Water Hydra Head",
@@ -1545,7 +1545,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Flying Fish",
@@ -1554,7 +1554,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Flying Fish",
@@ -1563,7 +1563,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Emperors Skull",
@@ -1572,7 +1572,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Mound of Seagrass",
@@ -1581,7 +1581,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Vibrant Coral",
@@ -1590,7 +1590,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Baby Yeti",
@@ -1626,7 +1626,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Deep Sea Orb",
@@ -1635,7 +1635,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Spooky Hook",
@@ -1644,7 +1644,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Vampire Fang",
@@ -1725,7 +1725,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Broken Radar",
@@ -1878,7 +1878,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Severed Pincer",
@@ -1896,7 +1896,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Taurus Helmet",
@@ -1905,7 +1905,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Staff of the Volcano",
@@ -1914,7 +1914,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Flaming Chestplate",
@@ -1923,7 +1923,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Magmarizer 6",
@@ -1941,7 +1941,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Fire Protection 6",
@@ -1950,7 +1950,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Pitchin' Koi",
@@ -1968,7 +1968,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Moogma Leggings",
@@ -1977,7 +1977,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Slug Boots",
@@ -1986,7 +1986,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Singed Powder",
@@ -1995,7 +1995,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Seared Escargot",
@@ -2004,7 +2004,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Fried Feather",
@@ -2013,7 +2013,7 @@
     "rarity": "Fishing",
     "category": "Fishing",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Magma Core",
@@ -2031,7 +2031,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Quick Claw",
@@ -2040,7 +2040,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Recall Potion",
@@ -2049,7 +2049,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Precious Pearl",
@@ -2058,7 +2058,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Claw Fossil",
@@ -2067,7 +2067,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Gemstone Mixture",
@@ -2076,7 +2076,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Fortune 4",
@@ -2085,7 +2085,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Jaderald",
@@ -2094,7 +2094,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Dwarven O's Gemstone Grahams",
@@ -2103,7 +2103,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Helix Fossil",
@@ -2112,7 +2112,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Lapidary 1",
@@ -2121,7 +2121,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Divan Fragment",
@@ -2130,7 +2130,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Pickonimbus 2000",
@@ -2139,7 +2139,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Flawless Gemstone",
@@ -2148,7 +2148,7 @@
     "rarity": "Mining",
     "category": "Mining",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Ice Cold 1",
@@ -2238,7 +2238,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Bal",
@@ -2247,7 +2247,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Common Enderman",
@@ -2256,7 +2256,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Uncommon Enderman",
@@ -2265,7 +2265,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Rare Enderman",
@@ -2274,7 +2274,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Enderman",
@@ -2283,7 +2283,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Enderman",
@@ -2292,7 +2292,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Hound",
@@ -2364,7 +2364,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Magma Cube",
@@ -2373,7 +2373,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Magma Cube",
@@ -2382,7 +2382,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Tarantula",
@@ -2391,7 +2391,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Tarantula",
@@ -2400,7 +2400,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Ender Dragon",
@@ -2409,7 +2409,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Ender Dragon",
@@ -2427,7 +2427,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Aspect of the Dragon",
@@ -2436,7 +2436,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Dragon Claw",
@@ -2445,7 +2445,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Dragon Scale",
@@ -2454,7 +2454,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Travel Scroll to Dragon's Nest",
@@ -2463,7 +2463,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Tier Boost Core",
@@ -2472,7 +2472,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Golem",
@@ -2481,7 +2481,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Golem",
@@ -2490,7 +2490,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Hilt of Revelations",
@@ -2499,7 +2499,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Crochet Tiger Plushie",
@@ -2508,7 +2508,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Cretan Urn",
@@ -2517,7 +2517,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Antique Remedies",
@@ -2526,7 +2526,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Dwarf Turtle Shelmet",
@@ -2535,7 +2535,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Daedalus Stick",
@@ -2544,7 +2544,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Minos Relic",
@@ -2553,7 +2553,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Brain Food",
@@ -2580,7 +2580,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Fateful Stinger",
@@ -2589,7 +2589,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Manti-core",
@@ -2607,7 +2607,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Shimmering Wool",
@@ -2634,7 +2634,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Pesterminator 1",
@@ -2643,7 +2643,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Chirping Stereo",
@@ -2652,7 +2652,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Bookworm's Favorite Book",
@@ -2661,7 +2661,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Squeaky Mousemat",
@@ -2670,7 +2670,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Squeaky Toy",
@@ -2679,7 +2679,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Fire in a Bottle",
@@ -2688,7 +2688,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Beady Eyes",
@@ -2697,7 +2697,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Locust Larva",
@@ -2706,7 +2706,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Sunset 1",
@@ -2715,7 +2715,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Clipped Wings",
@@ -2724,7 +2724,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Wriggling Larva",
@@ -2733,7 +2733,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Mantid Claw",
@@ -2742,7 +2742,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Slug",
@@ -2751,7 +2751,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Legendary Slug",
@@ -2760,7 +2760,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Helmet",
@@ -2769,7 +2769,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Leggings",
@@ -2778,7 +2778,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Chestplate",
@@ -2787,7 +2787,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Boots",
@@ -2796,7 +2796,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Fang",
@@ -2805,7 +2805,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Necklace",
@@ -2823,7 +2823,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Arachne's Belt",
@@ -2850,7 +2850,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Epic Combat EXP Boost",
@@ -2859,7 +2859,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Rare Combat EXP Boost",
@@ -2868,7 +2868,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Runebook",
@@ -2877,7 +2877,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "ANY Tier 6 Book",
@@ -2886,7 +2886,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "ANY Tier 7 Book",
@@ -2904,7 +2904,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Enchanted Baked Potato",
@@ -2913,7 +2913,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Enchanted Cooked Porkchop",
@@ -2922,7 +2922,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Farming For Dummies",
@@ -2931,7 +2931,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Potato Spreading",
@@ -2940,7 +2940,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Harvesting 6",
@@ -2949,7 +2949,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Flying Pig",
@@ -2958,7 +2958,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Blood God Crest",
@@ -2967,7 +2967,7 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   },
   {
     "name": "Potato Talisman",
@@ -2976,6 +2976,6 @@
     "rarity": "Misc",
     "category": "Misc",
     "notes": "",
-    "dropped": true
+    "dropped": false
   }
 ]
