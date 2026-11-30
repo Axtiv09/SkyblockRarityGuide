@@ -3,15 +3,21 @@ package com.example.skyblockrarityguide;
 import com.google.gson.Gson;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
+import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
+import net.minecraft.resources.Identifier;
+import com.mojang.blaze3d.platform.InputConstants;
 import org.lwjgl.glfw.GLFW;
 
 import java.io.InputStreamReader;
 import java.io.Reader;
 import java.io.Writer;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.HashSet;
@@ -20,17 +26,47 @@ import java.util.Set;
 
 public final class SkyblockRarityGuideClient implements ClientModInitializer {
     public static final String MOD_ID = "skyblockrarityguide";
-    private boolean guideHeld;
+    private static KeyMapping openGuideKey;
 
     @Override
     public void onInitializeClient() {
+        Identifier categoryId = Identifier.fromNamespaceAndPath(MOD_ID, "controls");
+        KeyMapping.Category category = KeyMapping.Category.register(categoryId);
+        openGuideKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+                "key." + MOD_ID + ".open",
+                InputConstants.Type.KEYSYM,
+                GLFW.GLFW_KEY_H,
+                category
+        ));
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
-            boolean down = GLFW.glfwGetKey(client.getWindow().handle(), GLFW.GLFW_KEY_H) == GLFW.GLFW_PRESS;
-            if (down && !guideHeld) {
+            while (openGuideKey.consumeClick()) {
                 client.setScreenAndShow(new RarityGuideScreen());
             }
-            guideHeld = down;
         });
+
+        HudElementRegistry.addLast(
+                Identifier.fromNamespaceAndPath(MOD_ID, "drop_progress"),
+                (graphics, deltaTracker) -> {
+                    Minecraft minecraft = Minecraft.getInstance();
+                    if (minecraft.player == null) return;
+
+                    List<DropEntry> entries = catalog();
+                    int dropped = 0;
+                    for (DropEntry entry : entries) {
+                        if (entry.dropped) dropped++;
+                    }
+
+                    int windowWidth = minecraft.getWindow().getGuiScaledWidth();
+                    int x = windowWidth - 140;
+                    int y = 8;
+                    graphics.fill(x - 3, y - 3, x + 137, y + 29, 0xA0000000);
+                    graphics.fill(x - 3, y - 3, x + 137, y - 2, 0xFF555555);
+                    graphics.text(minecraft.font, "Drop Tracker", x, y + 2, 0xFFFFFF55, true);
+                    graphics.text(minecraft.font, dropped + " / " + entries.size() + " dropped", x, y + 15,
+                            dropped == entries.size() ? 0xFF55FF55 : 0xFFFFFFFF, true);
+                }
+        );
     }
 
     public static final class DropEntry {
