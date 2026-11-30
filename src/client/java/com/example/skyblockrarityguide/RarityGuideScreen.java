@@ -24,25 +24,24 @@ public class RarityGuideScreen extends Screen {
     private boolean rarestFirst;
 
     public RarityGuideScreen() {
-        super(Component.literal("RNG Drop Tracker"));
+        super(Component.literal("RNG Drop Tracker - Manual Check Off"));
     }
 
     @Override
     protected void init() {
-        int panelWidth = Math.min(760, width - 24);
-        int panelLeft = (width - panelWidth) / 2;
+        int panelWidth = width - 16;
+        int panelLeft = 8;
+        int panelRight = width - 8;
+        int panelTop = 24;
+        int panelBottom = height - 8;
 
-        search = new EditBox(font, panelLeft + 126, 37, 260, 18, Component.literal("Search drops..."));
+        search = new EditBox(font, panelLeft + 132, 38, Math.min(340, panelWidth - 480), 18, Component.literal("Search drops..."));
         search.setMaxLength(64);
         search.setResponder(value -> {
             query = value.toLowerCase();
             scroll = 0;
         });
         addRenderableWidget(search);
-
-        addRenderableWidget(Button.builder(Component.literal("Close"), button -> onClose())
-                .bounds(width / 2 - 40, height - 28, 80, 20)
-                .build());
     }
 
     private List<SkyblockRarityGuideClient.DropEntry> filtered() {
@@ -79,13 +78,12 @@ public class RarityGuideScreen extends Screen {
 
     @Override
     public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        graphics.fill(0, 0, width, height, 0xB0000000);
+        graphics.fill(0, 0, width, height, 0xA0000000);
 
-        int panelWidth = Math.min(760, width - 24);
-        int panelLeft = (width - panelWidth) / 2;
-        int panelRight = panelLeft + panelWidth;
-        int panelTop = 32;
-        int panelBottom = height - 18;
+        int panelLeft = 8;
+        int panelRight = width - 8;
+        int panelTop = 24;
+        int panelBottom = height - 8;
 
         graphics.fill(panelLeft - 1, panelTop - 1, panelRight + 1, panelBottom + 1, 0xFF171717);
         graphics.fill(panelLeft, panelTop, panelRight, panelBottom, 0xE0141414);
@@ -107,35 +105,31 @@ public class RarityGuideScreen extends Screen {
         String percent = String.format("%.1f%%", dropped * 100.0 / total);
         graphics.text(font, percent, panelRight - font.width(percent) - 8, 16, 0xFF55FF55, true);
 
-        graphics.fill(panelLeft, 25, panelRight, 58, 0xFF202020);
-        search.setPosition(panelLeft + 126, 37);
+        graphics.fill(panelLeft, 25, panelRight, 92, 0xFF242424);
+        search.setPosition(panelLeft + 224, 34);
+        search.setWidth(Math.min(360, Math.max(180, panelRight - panelLeft - 520)));
 
-        String allText = "All";
-        drawToolbarButton(graphics, panelLeft + 6, 32, 35, 20, allText, category.equals("All"), mouseX, mouseY);
-        drawToolbarButton(graphics, panelLeft + 43, 32, 52, 20, "Missing", status.equals("Missing"), mouseX, mouseY);
-        drawToolbarButton(graphics, panelLeft + 97, 32, 62, 20, "Dropped", status.equals("Dropped"), mouseX, mouseY);
+        drawToolbarButton(graphics, panelLeft + 8, 32, 52, 22, "All", category.equals("All") && status.equals("All"), mouseX, mouseY);
+        drawToolbarButton(graphics, panelLeft + 64, 32, 72, 22, "Missing", status.equals("Missing"), mouseX, mouseY);
+        drawToolbarButton(graphics, panelLeft + 140, 32, 76, 22, "Dropped", status.equals("Dropped"), mouseX, mouseY);
 
-        int sortX = panelRight - 112;
-        drawToolbarButton(graphics, sortX, 32, 104, 20, "Rarest first", rarestFirst, mouseX, mouseY);
+        int sortX = panelRight - 116;
+        drawToolbarButton(graphics, sortX, 32, 108, 22, "Rarest first", rarestFirst, mouseX, mouseY);
 
-        int sidebarWidth = 92;
-        int sidebarLeft = panelLeft - sidebarWidth;
-        if (sidebarLeft >= 0) {
-            graphics.fill(sidebarLeft, 58, panelLeft - 4, panelBottom, 0xC0121212);
-            String[] categories = {"Fishing", "Mining", "Misc", "Slayers", "Dungeons", "Kuudra"};
-            int y = 68;
-            for (int i = 0; i < categories.length; i++) {
-                boolean selected = categories[i].equalsIgnoreCase(category);
-                if (selected) graphics.fill(sidebarLeft, y - 2, panelLeft - 4, y + 13, 0x802F4F4F);
-                graphics.text(font, categories[i], sidebarLeft + 8, y, selected ? 0xFFFFFFFF : 0xFFBBBBBB, true);
-                y += 19;
-            }
+        String[] categories = {"Fishing", "Mining", "Misc", "Slayers", "Dungeons", "Kuudra"};
+        int categoryX = panelLeft + 8;
+        int categoryY = 62;
+        for (String value : categories) {
+            int categoryWidth = font.width(value) + 24;
+            drawToolbarButton(graphics, categoryX, categoryY, categoryWidth, 22, value,
+                    category.equalsIgnoreCase(value), mouseX, mouseY);
+            categoryX += categoryWidth + 4;
         }
 
         List<SkyblockRarityGuideClient.DropEntry> entries = filtered();
-        int top = 61;
-        int bottom = panelBottom - 8;
-        int rowHeight = 15;
+        int top = 96;
+        int bottom = panelBottom - 12;
+        int rowHeight = 24;
         int visible = Math.max(1, (bottom - top) / rowHeight);
         int maxScroll = Math.max(0, entries.size() - visible);
         scroll = Math.max(0, Math.min(scroll, maxScroll));
@@ -145,28 +139,23 @@ public class RarityGuideScreen extends Screen {
             int y = top + i * rowHeight;
             if (i % 2 == 0) graphics.fill(panelLeft + 4, y - 1, panelRight - 4, y + rowHeight - 2, 0x22000000);
 
-            int checkSize = 9;
-            int checkX = panelLeft + 11;
-            int checkY = y + 2;
-            graphics.fill(checkX - 1, checkY - 1, checkX + checkSize + 1, checkY + checkSize + 1, 0xFF9A9A9A);
+            int checkSize = 12;
+            int checkX = panelLeft + 14;
+            int checkY = y + 5;
+            graphics.fill(checkX - 1, checkY - 1, checkX + checkSize + 1, checkY + checkSize + 1, 0xFFAAAAAA);
             graphics.fill(checkX, checkY, checkX + checkSize, checkY + checkSize, 0xFF050505);
             if (entry.dropped) {
-                graphics.fill(checkX + 2, checkY + 2, checkX + 7, checkY + 7, 0xFF55FF55);
+                graphics.fill(checkX + 3, checkY + 3, checkX + 9, checkY + 9, 0xFF55FF55);
             }
 
-            int nameX = checkX + 16;
-            int nameColor = entry.dropped ? 0xFF55FF55 : 0xFFFF5555;
-            graphics.text(font, entry.name, nameX, y + 2, nameColor, true);
+            int nameX = checkX + 22;
+            graphics.text(font, entry.name, nameX, y + 7, entry.dropped ? 0xFF55FF55 : 0xFFFF5555, true);
 
             String sourceText = entry.category + " > " + entry.source;
-            int sourceX = panelRight - 190;
-            if (font.width(sourceText) + sourceX <= panelRight - 82) {
-                graphics.text(font, sourceText, sourceX, y + 2, 0xFF777777, true);
-            }
+            int sourceX = panelRight - 260;
+            graphics.text(font, sourceText, sourceX, y + 7, 0xFF888888, true);
 
-            int chanceColor = chanceColor(entry.chance);
-            String chance = entry.chance;
-            graphics.text(font, chance, panelRight - 58, y + 2, chanceColor, true);
+            graphics.text(font, entry.chance, panelRight - 82, y + 7, chanceColor(entry.chance), true);
         }
 
         if (entries.isEmpty()) {
@@ -211,8 +200,8 @@ public class RarityGuideScreen extends Screen {
     @Override
     public boolean mouseScrolled(double mouseX, double mouseY, double horizontalAmount, double verticalAmount) {
         int panelBottom = height - 26;
-        int top = 61;
-        int rowHeight = 15;
+        int top = 96;
+        int rowHeight = 24;
         int visible = Math.max(1, (panelBottom - top) / rowHeight);
         List<SkyblockRarityGuideClient.DropEntry> entries = filtered();
         int maxScroll = Math.max(0, entries.size() - visible);
@@ -225,59 +214,59 @@ public class RarityGuideScreen extends Screen {
         double mouseX = event.x();
         double mouseY = event.y();
         int button = event.button();
-        int panelWidth = Math.min(760, width - 24);
-        int panelLeft = (width - panelWidth) / 2;
-        int panelRight = panelLeft + panelWidth;
+        int panelLeft = 8;
+        int panelRight = width - 8;
 
         if (button == 0) {
-            if (mouseY >= 32 && mouseY <= 52) {
-                if (mouseX >= panelLeft + 6 && mouseX <= panelLeft + 41) {
+            if (mouseY >= 32 && mouseY <= 54) {
+                if (mouseX >= panelLeft + 8 && mouseX <= panelLeft + 60) {
                     category = "All";
                     status = "All";
                     scroll = 0;
                     return true;
                 }
-                if (mouseX >= panelLeft + 43 && mouseX <= panelLeft + 95) {
+                if (mouseX >= panelLeft + 64 && mouseX <= panelLeft + 136) {
                     status = status.equals("Missing") ? "All" : "Missing";
                     scroll = 0;
                     return true;
                 }
-                if (mouseX >= panelLeft + 97 && mouseX <= panelLeft + 159) {
+                if (mouseX >= panelLeft + 140 && mouseX <= panelLeft + 216) {
                     status = status.equals("Dropped") ? "All" : "Dropped";
                     scroll = 0;
                     return true;
                 }
-                if (mouseX >= panelRight - 112 && mouseX <= panelRight - 8) {
+                if (mouseX >= panelRight - 116 && mouseX <= panelRight - 8) {
                     rarestFirst = !rarestFirst;
                     scroll = 0;
                     return true;
                 }
             }
 
-            int sidebarLeft = panelLeft - 92;
-            if (sidebarLeft >= 0 && mouseX >= sidebarLeft && mouseX <= panelLeft - 4) {
+            if (mouseY >= 62 && mouseY <= 84) {
                 String[] categories = {"Fishing", "Mining", "Misc", "Slayers", "Dungeons", "Kuudra"};
-                int y = 68;
+                int categoryX = panelLeft + 8;
                 for (String value : categories) {
-                    if (mouseY >= y - 2 && mouseY <= y + 13) {
+                    int categoryWidth = font.width(value) + 24;
+                    if (mouseX >= categoryX && mouseX <= categoryX + categoryWidth) {
                         category = category.equalsIgnoreCase(value) ? "All" : value;
                         scroll = 0;
                         return true;
                     }
-                    y += 19;
+                    categoryX += categoryWidth + 4;
                 }
             }
 
-            int top = 61;
-            int rowHeight = 15;
+            int top = 96;
+            int rowHeight = 24;
             int bottom = height - 26;
             int visible = Math.max(1, (bottom - top) / rowHeight);
             List<SkyblockRarityGuideClient.DropEntry> entries = filtered();
             for (int i = 0; i < visible && scroll + i < entries.size(); i++) {
                 int y = top + i * rowHeight;
                 if (mouseY >= y && mouseY <= y + rowHeight - 1
-                        && mouseX >= panelLeft + 8 && mouseX <= panelLeft + 22) {
+                        && mouseX >= panelLeft + 8 && mouseX <= panelLeft + 32) {
                     entries.get(scroll + i).dropped = !entries.get(scroll + i).dropped;
+                    SkyblockRarityGuideClient.saveDroppedState();
                     return true;
                 }
             }

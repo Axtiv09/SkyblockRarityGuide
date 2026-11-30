@@ -3,13 +3,20 @@ package com.example.skyblockrarityguide;
 import com.google.gson.Gson;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.minecraft.client.Minecraft;
 import org.lwjgl.glfw.GLFW;
 
 import java.io.InputStreamReader;
+import java.io.Reader;
+import java.io.Writer;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
 import java.util.Collections;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 public final class SkyblockRarityGuideClient implements ClientModInitializer {
     public static final String MOD_ID = "skyblockrarityguide";
@@ -75,11 +82,51 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
                                 entry.notes,
                                 entry.dropped))
                         .toArray(DropEntry[]::new);
+                Set<String> savedDropped = loadDroppedState();
+                for (DropEntry entry : catalog) {
+                    if (savedDropped.contains(entry.name)) entry.dropped = true;
+                }
                 CATALOG = Collections.unmodifiableList(Arrays.asList(catalog));
             } catch (Exception exception) {
                 throw new IllegalStateException("Could not load RNG drop catalog", exception);
             }
         }
         return CATALOG;
+    }
+
+    private static Path droppedFile() {
+        return Minecraft.getInstance().gameDirectory.toPath()
+                .resolve("config/skyblockrarityguide/dropped.json");
+    }
+
+    public static void saveDroppedState() {
+        if (CATALOG == null) return;
+        Set<String> names = new HashSet<>();
+        for (DropEntry entry : CATALOG) {
+            if (entry.dropped) names.add(entry.name);
+        }
+        try {
+            Path file = droppedFile();
+            Files.createDirectories(file.getParent());
+            try (Writer writer = Files.newBufferedWriter(file, StandardCharsets.UTF_8)) {
+                new Gson().toJson(names, writer);
+            }
+        } catch (Exception ignored) {
+        }
+    }
+
+    private static Set<String> loadDroppedState() {
+        Set<String> names = new HashSet<>();
+        try {
+            Path file = droppedFile();
+            if (Files.isRegularFile(file)) {
+                try (Reader reader = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
+                    String[] saved = new Gson().fromJson(reader, String[].class);
+                    if (saved != null) Collections.addAll(names, saved);
+                }
+            }
+        } catch (Exception ignored) {
+        }
+        return names;
     }
 }
