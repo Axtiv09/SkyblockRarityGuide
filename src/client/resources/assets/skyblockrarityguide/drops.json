@@ -1,0 +1,2981 @@
+[
+  {
+    "name": "Smite 6",
+    "source": "Revenant Horror",
+    "chance": "0.4%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Beheaded Horror",
+    "source": "Revenant Horror",
+    "chance": "0.158%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Revenant Catalyst",
+    "source": "Revenant Horror",
+    "chance": "0.99%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Snake Rune",
+    "source": "Revenant Horror",
+    "chance": "0.148%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Festering Maggot",
+    "source": "Revenant Horror",
+    "chance": "0.148%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Scythe Blade",
+    "source": "Revenant Horror",
+    "chance": "0.118%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Severed Hand",
+    "source": "Revenant Horror",
+    "chance": "0.048%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Shredded Sinew",
+    "source": "Revenant Horror",
+    "chance": "0.055%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Warden Heart",
+    "source": "Revenant Horror",
+    "chance": "0.014%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Darkness Within Rune",
+    "source": "Tarantula Broodfather",
+    "chance": "0.39%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Bane of Arthropods 6",
+    "source": "Tarantula Broodfather",
+    "chance": "0.21%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Tarantula Catalyst",
+    "source": "Tarantula Broodfather",
+    "chance": "0.25%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fly Swatter",
+    "source": "Tarantula Broodfather",
+    "chance": "0.08%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Vial of Venom",
+    "source": "Tarantula Broodfather",
+    "chance": "0.08%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Tarantula Talisman",
+    "source": "Tarantula Broodfather",
+    "chance": "0.08%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Digested Mosquito",
+    "source": "Tarantula Broodfather",
+    "chance": "0.06%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Shriveled Wasp",
+    "source": "Tarantula Broodfather",
+    "chance": "0.1%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Ensnared Snail",
+    "source": "Tarantula Broodfather",
+    "chance": "0.06%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Primordial Eye",
+    "source": "Tarantula Broodfather",
+    "chance": "0.02%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Critical 6",
+    "source": "Sven Packmaster",
+    "chance": "0.41%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Furball",
+    "source": "Sven Packmaster",
+    "chance": "0.82%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Red Claw Egg",
+    "source": "Sven Packmaster",
+    "chance": "0.04%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Couture Rune",
+    "source": "Sven Packmaster",
+    "chance": "0.24%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Grizzly Salmon",
+    "source": "Sven Packmaster",
+    "chance": "0.06%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Overflux Capacitor",
+    "source": "Sven Packmaster",
+    "chance": "0.04%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Summoning Eye",
+    "source": "Voidgloom Seraph",
+    "chance": "0.67%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Pocket Espresso Machine",
+    "source": "Voidgloom Seraph",
+    "chance": "0.39%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "End Rune",
+    "source": "Voidgloom Seraph",
+    "chance": "0.7%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Handy Blood Chalice",
+    "source": "Voidgloom Seraph",
+    "chance": "0.18%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Sinful Dice",
+    "source": "Voidgloom Seraph",
+    "chance": "0.46%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Exceedingly Rare Ender Artifact Upgrader",
+    "source": "Voidgloom Seraph",
+    "chance": "0.03%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Void Conqueror Enderman Skin",
+    "source": "Voidgloom Seraph",
+    "chance": "0.18%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Etherwarp Merger",
+    "source": "Voidgloom Seraph",
+    "chance": "0.42%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Judgement Core",
+    "source": "Voidgloom Seraph",
+    "chance": "0.06%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Enchant Rune",
+    "source": "Voidgloom Seraph",
+    "chance": "0.05%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Endstone Idol",
+    "source": "Voidgloom Seraph",
+    "chance": "0.01%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Archfiend Dice",
+    "source": "Inferno Demonlord",
+    "chance": "1.16%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fire Aspect 3",
+    "source": "Inferno Demonlord",
+    "chance": "1.32%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fiery Burst Rune",
+    "source": "Inferno Demonlord",
+    "chance": "0.21%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Duplex 1",
+    "source": "Inferno Demonlord",
+    "chance": "1.84%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "High Class Archfiend Dice",
+    "source": "Inferno Demonlord",
+    "chance": "0.26%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wilson's Engineering Plans",
+    "source": "Inferno Demonlord",
+    "chance": "0.09%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Subzero Inverter",
+    "source": "Inferno Demonlord",
+    "chance": "0.09%",
+    "rarity": "Slayers",
+    "category": "Slayers",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Master Skull Tier 1",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Master Skull Tier 2",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Master Skull Tier 3",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Master Skull Tier 4",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Master Skull Tier 5",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Recombobulator",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Fuming Potato Book",
+    "source": "Misc",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Treasure Talisman",
+    "source": "Dungeons",
+    "chance": "varies",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Diamond Atom",
+    "source": "Dungeons",
+    "chance": "0.001",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Midas Jewel",
+    "source": "Dungeons",
+    "chance": "0.01",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Ice Spray Wand",
+    "source": "Dungeons",
+    "chance": "0.005",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Red Nose",
+    "source": "Floor 1",
+    "chance": "8.0893%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Balloon Snake",
+    "source": "Floor 1",
+    "chance": "10.8403%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Bonzo's Mask",
+    "source": "Floor 1",
+    "chance": "6.4354%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Bonzo's Staff",
+    "source": "Floor 1",
+    "chance": "1.8525%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Adaptive Blade",
+    "source": "Floor 2",
+    "chance": "6.0688%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Adaptive Belt",
+    "source": "Floor 2",
+    "chance": "9.7466%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Red Scarf",
+    "source": "Floor 2",
+    "chance": "3.663%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Scarf's Studies",
+    "source": "Floor 2",
+    "chance": "18.1082%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "First Master Star",
+    "source": "Floor 3",
+    "chance": "4.4899%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Adaptive Chestplate",
+    "source": "Floor 3",
+    "chance": "2.369%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Adaptive Leggings",
+    "source": "Floor 3",
+    "chance": "3.1119%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Adaptive Helmet",
+    "source": "Floor 3",
+    "chance": "6.851%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Adaptive Boots",
+    "source": "Floor 3",
+    "chance": "7.2512%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Suspicious Vial",
+    "source": "Floor 3",
+    "chance": "18.1307%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Necromancer's Brooch",
+    "source": "Floor 3",
+    "chance": "17.8872%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Second Master Star",
+    "source": "Floor 4",
+    "chance": "4.8989%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Mask",
+    "source": "Floor 4",
+    "chance": "0.6124%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Boots",
+    "source": "Floor 4",
+    "chance": "2.4506%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Shortbow",
+    "source": "Floor 4",
+    "chance": "2.4506%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Sword",
+    "source": "Floor 4",
+    "chance": "2.4506%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Wing",
+    "source": "Floor 4",
+    "chance": "4.984%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Bone",
+    "source": "Floor 4",
+    "chance": "5.8589%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Pet",
+    "source": "Floor 4",
+    "chance": "7.1466%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Spirit Stone",
+    "source": "Floor 4",
+    "chance": "7.1466%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Shadow Fury",
+    "source": "Floor 5",
+    "chance": "0.4702%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Last Breath",
+    "source": "Floor 5",
+    "chance": "0.4704%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Shadow Assassin Chestplate",
+    "source": "Floor 5",
+    "chance": "1.0445%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Livid Dagger",
+    "source": "Floor 5",
+    "chance": "2.3356%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Third Master Star",
+    "source": "Floor 5",
+    "chance": "1.1678%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Shadow Assassin Cloak",
+    "source": "Floor 5",
+    "chance": "3.3889%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Shadow Assassin Leggings",
+    "source": "Floor 5",
+    "chance": "3.3889%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Warped Stone",
+    "source": "Floor 5",
+    "chance": "1.3556%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Shadow Assassin Helmet",
+    "source": "Floor 5",
+    "chance": "7.4665%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Shadow Assassin Boots",
+    "source": "Floor 5",
+    "chance": "12.5377%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legion 1",
+    "source": "Floor 5",
+    "chance": "17.7685%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Overload 1",
+    "source": "Floor 5",
+    "chance": "17.7685%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Dark Orb",
+    "source": "Floor 5",
+    "chance": "26.8019%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Precursor Eye",
+    "source": "Floor 6",
+    "chance": "0.1983%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Giant's Sword",
+    "source": "Floor 6",
+    "chance": "0.4007%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Necromancer Lord Chestplate",
+    "source": "Floor 6",
+    "chance": "0.5753%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fourth Master Star",
+    "source": "Floor 6",
+    "chance": "0.7192%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Summoning Ring",
+    "source": "Floor 6",
+    "chance": "0.7192%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fel Skull",
+    "source": "Floor 6",
+    "chance": "1.2889%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Necromancer Lord Leggings",
+    "source": "Floor 6",
+    "chance": "2.8956%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Soulweaver Gloves",
+    "source": "Floor 6",
+    "chance": "2.9493%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Necromancer Lord Helmet",
+    "source": "Floor 6",
+    "chance": "3.9882%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Sadan's Brooch",
+    "source": "Floor 6",
+    "chance": "4.3425%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Necromancer Lord Boots",
+    "source": "Floor 6",
+    "chance": "6.5644%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Swarm 1",
+    "source": "Floor 6",
+    "chance": "19.1287%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Giant Tooth",
+    "source": "Floor 6",
+    "chance": "6.7631%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Implosion",
+    "source": "Floor 7",
+    "chance": "0.2781%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Shadow Warp",
+    "source": "Floor 7",
+    "chance": "0.2781%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Shield",
+    "source": "Floor 7",
+    "chance": "0.2781%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Necron's Handle",
+    "source": "Floor 7",
+    "chance": "0.2003%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Dark Claymore",
+    "source": "Floor 7",
+    "chance": "0.1181%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Auto Recombobulator",
+    "source": "Floor 7",
+    "chance": "1.1116%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fifth Master Star",
+    "source": "Floor 7",
+    "chance": "0.4185%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Chestplate",
+    "source": "Floor 7",
+    "chance": "1.1882%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "One For All 1",
+    "source": "Floor 7",
+    "chance": "1.2881%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Leggings",
+    "source": "Floor 7",
+    "chance": "5.8363%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Cloak Sword",
+    "source": "Floor 7",
+    "chance": "9.2778%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Blood",
+    "source": "Floor 7",
+    "chance": "9.7425%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Helmet",
+    "source": "Floor 7",
+    "chance": "9.7425%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Thunderlord 7",
+    "source": "Floor 7",
+    "chance": "0.4247%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Soul Eater 1",
+    "source": "Floor 7",
+    "chance": "17.2611%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Boots",
+    "source": "Floor 7",
+    "chance": "11.0141%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wither Catalyst",
+    "source": "Floor 7",
+    "chance": "9.5306%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Precursor Gear",
+    "source": "Floor 7",
+    "chance": "27.8164%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Goldor the Fish",
+    "source": "Floor 7",
+    "chance": "5.989%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Maxor the Fish",
+    "source": "Floor 7",
+    "chance": "5.989%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Storm the Fish",
+    "source": "Floor 7",
+    "chance": "5.989%",
+    "rarity": "Dungeons",
+    "category": "Dungeons",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Ananke Shard",
+    "source": "Kuudra",
+    "chance": "0.05%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hellstorm Wand",
+    "source": "Kuudra",
+    "chance": "0.1%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Tormentor",
+    "source": "Kuudra",
+    "chance": "0.1%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Ananke Feather",
+    "source": "Kuudra",
+    "chance": "0.36%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Burning Kuudra Core",
+    "source": "Kuudra",
+    "chance": "0.51%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hollow Wand",
+    "source": "Kuudra",
+    "chance": "0.72%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Aurora Staff",
+    "source": "Kuudra",
+    "chance": "0.72%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Mandraa",
+    "source": "Kuudra",
+    "chance": "1.23%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Molten Belt",
+    "source": "Kuudra",
+    "chance": "1.23%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Molten Bracelet",
+    "source": "Kuudra",
+    "chance": "1.23%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Molten Cloak",
+    "source": "Kuudra",
+    "chance": "1.23%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Molten Necklace",
+    "source": "Kuudra",
+    "chance": "1.23%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Aurora Boots",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Aurora Chestplate",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Aurora Leggings",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Aurora Helmet",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Crimson Boots",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Crimson Chestplate",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Crimson Helmet",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Crimson Leggings",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fervor Boots",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fervor Helmet",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fervor Chestplate",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fervor Leggings",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hollow Boots",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hollow Chestplate",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hollow Helmet",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hollow Leggings",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Terror Boots",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Terror Chestplate",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Terror Leggings",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Terror Helmet",
+    "source": "Kuudra",
+    "chance": "2.96%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Inferno 1",
+    "source": "Kuudra",
+    "chance": "0.38%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fatal Tempo 1",
+    "source": "Kuudra",
+    "chance": "0.22%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Dusty Travel Scroll to the Kuudra Skull",
+    "source": "Kuudra",
+    "chance": "0.87%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Kuudra Mandible",
+    "source": "Kuudra",
+    "chance": "1.75%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Wheel of Fate",
+    "source": "Kuudra",
+    "chance": "2.68%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Strong Mana 5",
+    "source": "Kuudra",
+    "chance": "9.62%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Hardened Mana 5",
+    "source": "Kuudra",
+    "chance": "9.62%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Ferocious Mana 5",
+    "source": "Kuudra",
+    "chance": "9.62%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Mana Vampire 5",
+    "source": "Kuudra",
+    "chance": "9.62%",
+    "rarity": "Kuudra",
+    "category": "Kuudra",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Fish Affinity Talisman",
+    "source": "Water",
+    "chance": "30%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Water Hydra Head",
+    "source": "Water",
+    "chance": "14%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Titanoboa Shed",
+    "source": "Water",
+    "chance": "0.2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Snake Eyes",
+    "source": "Water",
+    "chance": "0.11%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Prince's Crown Jewel",
+    "source": "Water",
+    "chance": "0.25%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Rare Flying Fish",
+    "source": "Water",
+    "chance": "4%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Flying Fish",
+    "source": "Water",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Flying Fish",
+    "source": "Water",
+    "chance": "0.5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Emperors Skull",
+    "source": "Water",
+    "chance": "20%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Mound of Seagrass",
+    "source": "Water",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Vibrant Coral",
+    "source": "Water",
+    "chance": "0.5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Baby Yeti",
+    "source": "Water",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "True Ice",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Walnut",
+    "source": "Water",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Lucky Hoof",
+    "source": "Water",
+    "chance": "0.01",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Deep Sea Orb",
+    "source": "Water",
+    "chance": "varies",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Spooky Hook",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Vampire Fang",
+    "source": "Water",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Shredded Line",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Great White Shark Tooth",
+    "source": "Water",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Tiger Shark Tooth",
+    "source": "Water",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Blue Shark Tooth",
+    "source": "Water",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Nurse Shark Tooth",
+    "source": "Water",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Epic Megalodon",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Legendary Megalodon",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Ink Splat",
+    "source": "Water",
+    "chance": "4%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Broken Radar",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Edible Seaweed",
+    "source": "Water",
+    "chance": "0.1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Octopus Tendril",
+    "source": "Water",
+    "chance": "0.1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Troubled Bubble",
+    "source": "Water",
+    "chance": "0.2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Tiki Mask",
+    "source": "Water",
+    "chance": "0.1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Rabbit Hat",
+    "source": "Water",
+    "chance": "25%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Lucky Clover Core",
+    "source": "Water",
+    "chance": "0.66%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Squid Boots",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Distant Echo",
+    "source": "Water",
+    "chance": "0.01",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Isopod Husk",
+    "source": "Water",
+    "chance": "0.02",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Reinforced Netting",
+    "source": "Water",
+    "chance": "0.01",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Water Hyacinth",
+    "source": "Water",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Chain of End Times",
+    "source": "Lava",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Brimstone Handle",
+    "source": "Lava",
+    "chance": "0.5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Burnt Texts",
+    "source": "Lava",
+    "chance": "0.25%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Radioactive Vial",
+    "source": "Lava",
+    "chance": "0.5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Scuttler Shell",
+    "source": "Lava",
+    "chance": "0.1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Severed Pincer",
+    "source": "Lava",
+    "chance": "0.2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Flash 1",
+    "source": "Lava",
+    "chance": "1.5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Taurus Helmet",
+    "source": "Lava",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Staff of the Volcano",
+    "source": "Lava",
+    "chance": "5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Flaming Chestplate",
+    "source": "Lava",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Magmarizer 6",
+    "source": "Lava",
+    "chance": "0.005",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Charm 1",
+    "source": "Lava",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Fire Protection 6",
+    "source": "Lava",
+    "chance": "0.005",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Pitchin' Koi",
+    "source": "Lava",
+    "chance": "0.4%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Blade of the Volcano",
+    "source": "Lava",
+    "chance": "5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Moogma Leggings",
+    "source": "Lava",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Slug Boots",
+    "source": "Lava",
+    "chance": "2%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Singed Powder",
+    "source": "Lava",
+    "chance": "1%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Seared Escargot",
+    "source": "Lava",
+    "chance": "4%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Fried Feather",
+    "source": "Lava",
+    "chance": "10%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Magma Core",
+    "source": "Lava",
+    "chance": "0.5%",
+    "rarity": "Fishing",
+    "category": "Fishing",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Divan's Alloy",
+    "source": "Crystal Nucleus",
+    "chance": "0.0055336%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Quick Claw",
+    "source": "Crystal Nucleus",
+    "chance": "0.0162754%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Recall Potion",
+    "source": "Crystal Nucleus",
+    "chance": "0.081377%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Precious Pearl",
+    "source": "Crystal Nucleus",
+    "chance": "0.1627541%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Claw Fossil",
+    "source": "Crystal Nucleus",
+    "chance": "0.1627541%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Gemstone Mixture",
+    "source": "Crystal Nucleus",
+    "chance": "0.2278557%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Fortune 4",
+    "source": "Crystal Nucleus",
+    "chance": "0.2278557%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Jaderald",
+    "source": "Crystal Nucleus",
+    "chance": "0.4719868%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Dwarven O's Gemstone Grahams",
+    "source": "Crystal Nucleus",
+    "chance": "0.4719868%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Helix Fossil",
+    "source": "Crystal Nucleus",
+    "chance": "1.3020325%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Lapidary 1",
+    "source": "Crystal Nucleus",
+    "chance": "1.3010325%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Divan Fragment",
+    "source": "Crystal Nucleus",
+    "chance": "1.9530487%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Pickonimbus 2000",
+    "source": "Crystal Nucleus",
+    "chance": "3.2550812%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Flawless Gemstone",
+    "source": "Crystal Nucleus",
+    "chance": "0.000923",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Ice Cold 1",
+    "source": "Corpses",
+    "chance": "6.55%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Frozen Scute",
+    "source": "Corpses",
+    "chance": "0.34%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Dwarven O's Metallic Minis",
+    "source": "Corpses",
+    "chance": "1.67%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Caged Wisp",
+    "source": "Corpses",
+    "chance": "1.83%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Shattered Locket",
+    "source": "Corpses",
+    "chance": "0.92%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Dwarven O's Block Bran",
+    "source": "Misc",
+    "chance": "10%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Rare Scatha Pet",
+    "source": "Misc",
+    "chance": "0.24%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Epic Scatha Pet",
+    "source": "Misc",
+    "chance": "0.12%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Legendary Scatha Pet",
+    "source": "Misc",
+    "chance": "0.04%",
+    "rarity": "Mining",
+    "category": "Mining",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Epic Bal",
+    "source": "Pets",
+    "chance": "0.000126",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Bal",
+    "source": "Pets",
+    "chance": "5e-05",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Common Enderman",
+    "source": "Pets",
+    "chance": "0.05%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Uncommon Enderman",
+    "source": "Pets",
+    "chance": "0.05%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Rare Enderman",
+    "source": "Pets",
+    "chance": "0.1%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Enderman",
+    "source": "Pets",
+    "chance": "0.01%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Enderman",
+    "source": "Pets",
+    "chance": "0.00006%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Hound",
+    "source": "Pets",
+    "chance": "0.003%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Legendary Hound",
+    "source": "Pets",
+    "chance": "0.001%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Common Squid",
+    "source": "Pets",
+    "chance": "0.0139%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Uncommon Squid",
+    "source": "Pets",
+    "chance": "0.0105%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Rare Squid",
+    "source": "Pets",
+    "chance": "0.0070%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Epic Squid",
+    "source": "Pets",
+    "chance": "0.0035%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Legendary Squid",
+    "source": "Pets",
+    "chance": "0.0017%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Legendary Rat",
+    "source": "Pets",
+    "chance": "0.2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Magma Cube",
+    "source": "Pets",
+    "chance": "1.5%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Magma Cube",
+    "source": "Pets",
+    "chance": "0.4%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Tarantula",
+    "source": "Pets",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Tarantula",
+    "source": "Pets",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Ender Dragon",
+    "source": "Ender Dragons",
+    "chance": "varies",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Ender Dragon",
+    "source": "Ender Dragons",
+    "chance": "varies",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Dragon Horn",
+    "source": "Ender Dragons",
+    "chance": "30%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Aspect of the Dragon",
+    "source": "Ender Dragons",
+    "chance": "varies",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Dragon Claw",
+    "source": "Ender Dragons",
+    "chance": "varies",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Dragon Scale",
+    "source": "Ender Dragons",
+    "chance": "30%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Travel Scroll to Dragon's Nest",
+    "source": "Ender Dragons",
+    "chance": "35%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Tier Boost Core",
+    "source": "Endstone Protector",
+    "chance": "0.2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Golem",
+    "source": "Endstone Protector",
+    "chance": "0.6%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Golem",
+    "source": "Endstone Protector",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Hilt of Revelations",
+    "source": "Diana",
+    "chance": "0.25%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Crochet Tiger Plushie",
+    "source": "Diana",
+    "chance": "0.05%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Cretan Urn",
+    "source": "Diana",
+    "chance": "0.2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Antique Remedies",
+    "source": "Diana",
+    "chance": "0.35%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Dwarf Turtle Shelmet",
+    "source": "Diana",
+    "chance": "0.35%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Daedalus Stick",
+    "source": "Diana",
+    "chance": "0.04%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Minos Relic",
+    "source": "Diana",
+    "chance": "0.02%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Brain Food",
+    "source": "Diana",
+    "chance": "0.25%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Looting VII",
+    "source": "Diana",
+    "chance": "0.005",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Chimera 1",
+    "source": "Diana",
+    "chance": "1%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Fateful Stinger",
+    "source": "Diana",
+    "chance": "0.015",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Manti-core",
+    "source": "Diana",
+    "chance": "0.0075",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Crown of Green",
+    "source": "Diana",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Shimmering Wool",
+    "source": "Diana",
+    "chance": "0.0075",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Green Bandana",
+    "source": "Garden",
+    "chance": "0.0878%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Atmospheric Filter",
+    "source": "Garden",
+    "chance": "0.5%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Pesterminator 1",
+    "source": "Garden",
+    "chance": "7%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Chirping Stereo",
+    "source": "Garden",
+    "chance": "1%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Bookworm's Favorite Book",
+    "source": "Garden",
+    "chance": "4%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Squeaky Mousemat",
+    "source": "Garden",
+    "chance": "1%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Squeaky Toy",
+    "source": "Garden",
+    "chance": "5%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Fire in a Bottle",
+    "source": "Garden",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Beady Eyes",
+    "source": "Garden",
+    "chance": "3%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Locust Larva",
+    "source": "Garden",
+    "chance": "4%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Sunset 1",
+    "source": "Garden",
+    "chance": "35%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Clipped Wings",
+    "source": "Garden",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Wriggling Larva",
+    "source": "Garden",
+    "chance": "1%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Mantid Claw",
+    "source": "Garden",
+    "chance": "2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Slug",
+    "source": "Garden",
+    "chance": "1%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Legendary Slug",
+    "source": "Garden",
+    "chance": "0.2%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Helmet",
+    "source": "Arachne",
+    "chance": "10%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Leggings",
+    "source": "Arachne",
+    "chance": "10%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Chestplate",
+    "source": "Arachne",
+    "chance": "10%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Boots",
+    "source": "Arachne",
+    "chance": "10%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Fang",
+    "source": "Arachne",
+    "chance": "10%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Necklace",
+    "source": "Arachne",
+    "chance": "0.025",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Arachne's Cloak",
+    "source": "Arachne",
+    "chance": "0.025",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Arachne's Belt",
+    "source": "Arachne",
+    "chance": "0.025",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Arachne's Gloves",
+    "source": "Arachne",
+    "chance": "0.025",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Arack",
+    "source": "Arachne",
+    "chance": "25%",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Epic Combat EXP Boost",
+    "source": "Combat",
+    "chance": "2e-05",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Rare Combat EXP Boost",
+    "source": "Combat",
+    "chance": "0.0001",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Runebook",
+    "source": "Combat",
+    "chance": "0.001",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "ANY Tier 6 Book",
+    "source": "Enchanting",
+    "chance": "0.053191",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "ANY Tier 7 Book",
+    "source": "Enchanting",
+    "chance": "0.000263",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": false
+  },
+  {
+    "name": "Guardian Pet",
+    "source": "Enchanting",
+    "chance": "0.000263",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Enchanted Baked Potato",
+    "source": "Shiny Pigs",
+    "chance": "0.0048",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Enchanted Cooked Porkchop",
+    "source": "Shiny Pigs",
+    "chance": "0.0048",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Farming For Dummies",
+    "source": "Shiny Pigs",
+    "chance": "0.048",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Potato Spreading",
+    "source": "Shiny Pigs",
+    "chance": "0.0144",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Harvesting 6",
+    "source": "Shiny Pigs",
+    "chance": "0.0096",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Flying Pig",
+    "source": "Shiny Pigs",
+    "chance": "0.0014",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Blood God Crest",
+    "source": "Shiny Pigs",
+    "chance": "0.001",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  },
+  {
+    "name": "Potato Talisman",
+    "source": "Shiny Pigs",
+    "chance": "0.0005",
+    "rarity": "Misc",
+    "category": "Misc",
+    "notes": "",
+    "dropped": true
+  }
+]
