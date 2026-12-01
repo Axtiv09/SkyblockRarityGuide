@@ -151,7 +151,8 @@ public class RarityGuideScreen extends Screen {
             int nameX = checkX + 22;
             graphics.text(font, entry.name, nameX, y + 7, entry.dropped ? 0xFF55FF55 : 0xFFFF5555, true);
 
-            String sourceText = entry.category + " > " + entry.source;
+            String sourceText = entry.location.isBlank() ? entry.category + " > " + entry.source
+                    : entry.location + " > " + entry.source;
             int sourceX = panelRight - 260;
             graphics.text(font, sourceText, sourceX, y + 7, 0xFF888888, true);
 

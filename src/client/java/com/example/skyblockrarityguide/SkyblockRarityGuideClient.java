@@ -4,6 +4,7 @@ import com.google.gson.Gson;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.minecraft.client.KeyMapping;
@@ -67,6 +68,10 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
                             dropped == entries.size() ? 0xFF55FF55 : 0xFFFFFFFF, true);
                 }
         );
+
+        ClientReceiveMessageEvents.GAME.register((message, overlay) -> detectDropInMessage(message.getString()));
+        ClientReceiveMessageEvents.CHAT.register((message, signedMessage, sender, boundType, timestamp) ->
+                detectDropInMessage(message.getString()));
     }
 
     public static final class DropEntry {
@@ -76,16 +81,18 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
         public final String rarity;
         public final String category;
         public final String notes;
+        public final String location;
         public boolean dropped;
 
         public DropEntry(String name, String source, String chance, String rarity, String category,
-                         String notes, boolean dropped) {
+                         String notes, String location, boolean dropped) {
             this.name = name;
             this.source = source;
             this.chance = chance;
             this.rarity = rarity;
             this.category = category;
             this.notes = notes;
+            this.location = location;
             this.dropped = dropped;
         }
     }
@@ -97,6 +104,7 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
         String rarity;
         String category;
         String notes;
+        String location;
         boolean dropped;
     }
 
@@ -116,6 +124,7 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
                                 entry.rarity,
                                 entry.category,
                                 entry.notes,
+                                entry.location,
                                 entry.dropped))
                         .toArray(DropEntry[]::new);
                 Set<String> savedDropped = loadDroppedState();
@@ -164,5 +173,17 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
         } catch (Exception ignored) {
         }
         return names;
+    }
+
+    private static void detectDropInMessage(String message) {
+        String normalized = message.toLowerCase().replace("§", "").replace("_", " ");
+        for (DropEntry entry : catalog()) {
+            if (normalized.contains(entry.name.toLowerCase())) {
+                if (!entry.dropped) {
+                    entry.dropped = true;
+                    saveDroppedState();
+                }
+            }
+        }
     }
 }
