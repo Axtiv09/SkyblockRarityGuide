@@ -2820,16 +2820,6 @@
     "location": "Diana Events"
   },
   {
-    "name": "Daedalus Stick",
-    "source": "Diana",
-    "chance": "0.04%",
-    "rarity": "Misc",
-    "category": "Misc",
-    "notes": "Diana Events",
-    "dropped": false,
-    "location": "Diana Events"
-  },
-  {
     "name": "Minos Relic",
     "source": "Diana",
     "chance": "0.02%",
@@ -3308,5 +3298,345 @@
     "notes": "Village",
     "dropped": false,
     "location": "Village"
+  },
+  {
+    "name": "Aquamarine Dye",
+    "source": "Aquatic Sea Creatures",
+    "chance": "0.002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Aquatic Sea Creatures",
+    "notes": "Aquatic Sea Creatures",
+    "dropped": false
+  },
+  {
+    "name": "Archfiend Dye",
+    "source": "Archfiend Dice",
+    "chance": "0.015%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Archfiend Dice",
+    "notes": "Archfiend Dice",
+    "dropped": false
+  },
+  {
+    "name": "Bone Dye",
+    "source": "Skeletons",
+    "chance": "0.00003%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Skeletons",
+    "notes": "Skeletons",
+    "dropped": false
+  },
+  {
+    "name": "Brick Red Dye",
+    "source": "Tarantula Broodfather",
+    "chance": "0.0004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Tarantula Broodfather",
+    "notes": "Tarantula Broodfather",
+    "dropped": false
+  },
+  {
+    "name": "Byzantium Dye",
+    "source": "Voidgloom Seraph",
+    "chance": "0.0004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Voidgloom Seraph",
+    "notes": "Voidgloom Seraph",
+    "dropped": false
+  },
+  {
+    "name": "Carmine Dye",
+    "source": "Magmatic Sea Creatures",
+    "chance": "0.002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Magmatic Sea Creatures",
+    "notes": "Magmatic Sea Creatures",
+    "dropped": false
+  },
+  {
+    "name": "Celadon Dye",
+    "source": "Bacte / Blobbercyst",
+    "chance": "0.01%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Bacte / Blobbercyst",
+    "notes": "Bacte / Blobbercyst",
+    "dropped": false
+  },
+  {
+    "name": "Celeste Dye",
+    "source": "Sven Packmaster",
+    "chance": "0.0004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Sven Packmaster",
+    "notes": "Sven Packmaster",
+    "dropped": false
+  },
+  {
+    "name": "Copper Dye",
+    "source": "Garden Visitors",
+    "chance": "0.2%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Garden Visitors",
+    "notes": "Garden Visitors",
+    "dropped": false
+  },
+  {
+    "name": "Cyclamen Dye",
+    "source": "Crimson Isle Mobs",
+    "chance": "0.002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Crimson Isle Mobs",
+    "notes": "Crimson Isle Mobs",
+    "dropped": false
+  },
+  {
+    "name": "Dark Purple Dye",
+    "source": "Dark Auction",
+    "chance": "0.25%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Dark Auction",
+    "notes": "Dark Auction",
+    "dropped": false
+  },
+  {
+    "name": "Dung Dye",
+    "source": "Garden Pests",
+    "chance": "0.002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Garden Pests",
+    "notes": "Garden Pests",
+    "dropped": false
+  },
+  {
+    "name": "Emerald Dye",
+    "source": "Garden Safari Critters",
+    "chance": "0.004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Garden Safari Critters",
+    "notes": "Garden Safari Critters",
+    "dropped": false
+  },
+  {
+    "name": "Flame Dye",
+    "source": "Inferno Demonlord",
+    "chance": "0.0002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Inferno Demonlord",
+    "notes": "Inferno Demonlord",
+    "dropped": false
+  },
+  {
+    "name": "Fossil Dye",
+    "source": "Suspicious Scrap",
+    "chance": "0.0002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Suspicious Scrap",
+    "notes": "Suspicious Scrap",
+    "dropped": false
+  },
+  {
+    "name": "Frostbitten Dye",
+    "source": "Glacite Corpses",
+    "chance": "0.01%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Glacite Corpses",
+    "notes": "Glacite Corpses",
+    "dropped": false
+  },
+  {
+    "name": "Jade Dye",
+    "source": "Crystal Nucleus",
+    "chance": "0.0002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Crystal Nucleus",
+    "notes": "Crystal Nucleus",
+    "dropped": false
+  },
+  {
+    "name": "Livid Dye",
+    "source": "Master Mode Floor V",
+    "chance": "0.02%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Master Mode Floor V",
+    "notes": "Master Mode Floor V",
+    "dropped": false
+  },
+  {
+    "name": "Mango Dye",
+    "source": "Galatea Tree Gifts",
+    "chance": "0.001%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Galatea Tree Gifts",
+    "notes": "Galatea Tree Gifts",
+    "dropped": false
+  },
+  {
+    "name": "Matcha Dye",
+    "source": "Revenant Horror",
+    "chance": "0.0004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Revenant Horror",
+    "notes": "Revenant Horror",
+    "dropped": false
+  },
+  {
+    "name": "Midnight Dye",
+    "source": "Spooky Sea Creatures",
+    "chance": "0.0002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Spooky Sea Creatures",
+    "notes": "Spooky Sea Creatures",
+    "dropped": false
+  },
+  {
+    "name": "Mocha Dye",
+    "source": "Potion Brewing",
+    "chance": "0.001%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Potion Brewing",
+    "notes": "Potion Brewing",
+    "dropped": false
+  },
+  {
+    "name": "Mythological Dye",
+    "source": "Mythological Creatures",
+    "chance": "0.002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Mythological Creatures",
+    "notes": "Mythological Creatures",
+    "dropped": false
+  },
+  {
+    "name": "Nadeshiko Dye",
+    "source": "Metaphysical Experiments",
+    "chance": "0.004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Metaphysical Experiments",
+    "notes": "Metaphysical Experiments",
+    "dropped": false
+  },
+  {
+    "name": "Necron Dye",
+    "source": "Master Mode Floor VII",
+    "chance": "0.04%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Master Mode Floor VII",
+    "notes": "Master Mode Floor VII",
+    "dropped": false
+  },
+  {
+    "name": "Nyanza Dye",
+    "source": "Commission Rewards",
+    "chance": "0.0004%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Commission Rewards",
+    "notes": "Commission Rewards",
+    "dropped": false
+  },
+  {
+    "name": "Pearlescent Dye",
+    "source": "The End Mobs",
+    "chance": "0.00002%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "The End Mobs",
+    "notes": "The End Mobs",
+    "dropped": false
+  },
+  {
+    "name": "Pelt Dye",
+    "source": "Trapper Animals",
+    "chance": "0.01%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Trapper Animals",
+    "notes": "Trapper Animals",
+    "dropped": false
+  },
+  {
+    "name": "Periwinkle Dye",
+    "source": "Runic Mobs",
+    "chance": "0.001%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Runic Mobs",
+    "notes": "Runic Mobs",
+    "dropped": false
+  },
+  {
+    "name": "Sangria Dye",
+    "source": "Riftstalker Bloodfiend",
+    "chance": "0.01%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Riftstalker Bloodfiend",
+    "notes": "Riftstalker Bloodfiend",
+    "dropped": false
+  },
+  {
+    "name": "Secret Dye",
+    "source": "Dungeon Secrets",
+    "chance": "0.0001%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Dungeon Secrets",
+    "notes": "Dungeon Secrets",
+    "dropped": false
+  },
+  {
+    "name": "Tentacle Dye",
+    "source": "Kuudra Reward Chest",
+    "chance": "0.005%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Kuudra Reward Chest",
+    "notes": "Kuudra Reward Chest",
+    "dropped": false
+  },
+  {
+    "name": "Treasure Dye",
+    "source": "Fishing Catches",
+    "chance": "0.01%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Fishing Catches",
+    "notes": "Fishing Catches",
+    "dropped": false
+  },
+  {
+    "name": "Wild Strawberry Dye",
+    "source": "Garden / Crops",
+    "chance": "0.12%",
+    "rarity": "Dyes",
+    "category": "Dyes",
+    "location": "Garden / Crops",
+    "notes": "Garden / Crops",
+    "dropped": false
   }
 ]

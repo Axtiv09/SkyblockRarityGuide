@@ -4,7 +4,6 @@ import com.google.gson.Gson;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
-import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.minecraft.client.KeyMapping;
@@ -24,6 +23,7 @@ import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
 
 public final class SkyblockRarityGuideClient implements ClientModInitializer {
     public static final String MOD_ID = "skyblockrarityguide";
@@ -70,8 +70,6 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
         );
 
         ClientReceiveMessageEvents.GAME.register((message, overlay) -> detectDropInMessage(message.getString()));
-        ClientReceiveMessageEvents.CHAT.register((message, signedMessage, sender, boundType, timestamp) ->
-                detectDropInMessage(message.getString()));
     }
 
     public static final class DropEntry {
@@ -176,13 +174,20 @@ public final class SkyblockRarityGuideClient implements ClientModInitializer {
     }
 
     private static void detectDropInMessage(String message) {
-        String normalized = message.toLowerCase().replace("§", "").replace("_", " ");
+        String normalized = message.toLowerCase().replace("§", "").replace("_", " ").trim();
+        boolean rareDropAnnouncement = normalized.startsWith("rare drop!")
+                || normalized.startsWith("very rare drop!")
+                || normalized.startsWith("crazy rare drop!")
+                || normalized.startsWith("pr rare drop!")
+                || normalized.startsWith("pet drop!")
+                || normalized.contains("pet dropped!")
+                || normalized.matches(".*\\b((rare|very rare|crazy rare|pr rare) drop)!.*");
+        if (!rareDropAnnouncement) return;
+
         for (DropEntry entry : catalog()) {
-            if (normalized.contains(entry.name.toLowerCase())) {
-                if (!entry.dropped) {
-                    entry.dropped = true;
-                    saveDroppedState();
-                }
+            if (normalized.contains(entry.name.toLowerCase()) && !entry.dropped) {
+                entry.dropped = true;
+                saveDroppedState();
             }
         }
     }
